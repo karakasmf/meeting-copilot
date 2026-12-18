@@ -1,0 +1,4 @@
+# NVIDIA GPU hızlandırması için (CUDA Toolkit kurmaya gerek yok, sadece güncel sürücü yeterli).
+# Yaklaşık 1 GB indirme.
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*

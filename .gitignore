@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Derleme çıktıları (Setup.exe GitHub Releases'e yüklenir, depoya değil)
+build/
+dist/
+
+# Kişisel veriler — asla depoya girmemeli
+.env
+*.log
+models/
+transcripts/
+context/
+logs/
+settings.json
+usage.json
